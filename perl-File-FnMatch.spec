@@ -2,10 +2,10 @@
 Summary:	Simple filename and pathname matching
 Name:		perl-%{modname}
 Version:	0.02
-Release:	26
+Release:	27
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/~mjp/%{modname}-%{version}/FnMatch.pm
+Url:		https://metacpan.org/release/File-FnMatch-0.02FnMatch.pm
 Source0:	http://search.cpan.org//CPAN/authors/id/M/MJ/MJP/File-FnMatch-0.02.tar.gz
 BuildRequires:	make
 BuildRequires:	perl(Test)
